@@ -1,0 +1,13 @@
+experiment_id: phase0b_hg002_micro_example
+status: planning
+sample_id: HG002
+reference_build: GRCh38
+initial_scope: very_small_interval_then_chr20_subset
+required_inputs:
+  - reference_fasta
+  - alignment_bam_or_cram
+  - truth_vcf
+  - high_confidence_bed
+target_variant_type: SNV
+intended_learning_goal: inspect_and_understand_fasta_bam_vcf_bed_relationships
+seed: 42
